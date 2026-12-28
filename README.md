@@ -1,4 +1,4 @@
-<img src="./assets/orbit.svg?v=3" width="100%" alt="Trushant Rathod — Software Engineer">
+<img src="https://raw.githubusercontent.com/trushantrathod/trushantrathod/d098bdc5e6dcb6bc3186a510b6daa84888c113a6/assets/orbit.svg" width="100%" alt="Trushant Rathod — Software Engineer">
 
 <p align="center">
   <a href="https://trushantrathod.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
