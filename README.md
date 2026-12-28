@@ -1,4 +1,4 @@
-<img src="./assets/orbit.svg" width="100%" alt="Trushant Rathod — Software Engineer working in full-stack development and applied AI">
+<img src="./assets/orbit.svg?v=3" width="100%" alt="Trushant Rathod — Software Engineer">
 
 <p align="center">
   <a href="https://trushantrathod.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
